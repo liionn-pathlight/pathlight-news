@@ -1,0 +1,10 @@
+{
+  "latest": "1.11.6.43",
+  "items": [
+    {
+      "id": "2026-12-27-willkommen",
+      "title": { "de": "Willkommen", "en": "Welcome", "fr": "Bienvenue" },
+      "text": { "de": "Ab jetzt gibt es Neuigkeiten direkt in der Mod.", "en": "News now appear right in the mod.", "fr": "Les actualités s’affichent désormais dans le mod." }
+    }
+  ]
+}
