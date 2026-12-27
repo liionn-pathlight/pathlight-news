@@ -2,9 +2,36 @@
   "latest": "1.11.6.43",
   "items": [
     {
+      "id": "rtp-2026-12-28-0038",
+      "title": {
+        "de": "Biom-Koordinaten erweitert",
+        "en": "Biome coordinates extended",
+        "fr": "Coordonnées des biomes étendues"
+      },
+      "text": {
+        "de": "Neuester Stand: 28.12.2026, 00:38 Uhr\n26888 zusätzliche Fundorte in Overworld, Nether und End.\nStarte Minecraft einmal neu, damit sie aktiv sind.",
+        "en": "Up to date as of 28.12.2026, 00:38\n26888 additional locations in the Overworld, Nether and End.\nRestart Minecraft once to activate them.",
+        "fr": "À jour au 28.12.2026, 00:38\n26888 emplacements supplémentaires dans l’Overworld, le Nether et l’End.\nRedémarre Minecraft une fois pour les activer."
+      }
+    },
+    {
       "id": "2026-12-27-willkommen",
-      "title": { "de": "Willkommen", "en": "Welcome", "fr": "Bienvenue" },
-      "text": { "de": "Ab jetzt gibt es Neuigkeiten direkt in der Mod.", "en": "News now appear right in the mod.", "fr": "Les actualités s’affichent désormais dans le mod." }
+      "title": {
+        "de": "Willkommen",
+        "en": "Welcome",
+        "fr": "Bienvenue"
+      },
+      "text": {
+        "de": "Ab jetzt gibt es Neuigkeiten direkt in der Mod.",
+        "en": "News now appear right in the mod.",
+        "fr": "Les actualités s’affichent désormais dans le mod."
+      }
     }
-  ]
+  ],
+  "patch": {
+    "file": "patch.txt",
+    "versions": [
+      "1.11.6"
+    ]
+  }
 }
