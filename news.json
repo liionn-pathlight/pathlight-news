@@ -2,31 +2,6 @@
   "latest": "1.11.6.80",
   "items": [
     {
-      "title": {
-        "de": "11",
-        "en": "11",
-        "fr": "11"
-      },
-      "text": {
-        "de": "11",
-        "en": "11",
-        "fr": "11"
-      },
-      "media": {
-        "file": "media_1798464139120.png",
-        "w": 576,
-        "h": 288,
-        "frames": 1,
-        "cols": 1,
-        "fps": 8,
-        "sha256": "9bbab374ddadc6211fe357d48c8070275c13c85fe611d0087384a3dd3cd772bc",
-        "full": true,
-        "screen": true,
-        "auto": true
-      },
-      "id": "news-1798464148770"
-    },
-    {
       "id": "rtp-2026-12-28-0038",
       "title": {
         "de": "Biom-Koordinaten erweitert",
@@ -86,8 +61,8 @@
     }
   },
   "locks": {
-    "data": "eyJyZXYiOjE3OTg0NjIyNTExMjQsImxpc3QiOlt7ImlkIjoiOWIyNWU1YmUxMTRlZGZmYjc1MzYzZmIwNjNjZDdlNzUiLCJhdCI6IjIwMjctMDEtMTgiLCJub3RlIjoiIn1dfQ==",
-    "sig": "e54e7d0fd30ce7e1a4ba10391420d04fd6677e10f075e62bd73377922b85873a139a15e4037edc462e7e6716d9389fb80387a25937c4bd8006d7a95804a656e7"
+    "data": "eyJyZXYiOjE3OTg0NjY2MDI2MTAsImxpc3QiOlt7ImlkIjoiOWIyNWU1YmUxMTRlZGZmYjc1MzYzZmIwNjNjZDdlNzUiLCJhdCI6IjIwMjctMDEtMTgiLCJub3RlIjoiIn0seyJpZCI6IjdiZDRjNGRkNTdjZGEwN2MyMDkzMGFiOWFiYzI4YzQwIiwiYXQiOiIyMDI3LTAxLTA0Iiwibm90ZSI6IkFuZnJhZ2UgYXVmIExpemVueiBtw7ZnbGljaCAoZ2VyaW5nZXIgVmVyZGFjaHQpIn1dfQ==",
+    "sig": "6ca505f169c5d7eabcbaa0d0c437824ecc5af8375851bbfc7f7aabb700b0f20b0de4c1062c9cc7e6e57aa03bc4bbdb5d86877b453607789bfb1bbcb9fae8a632"
   },
-  "sig": "612b3591950389a9a03e7dcd73cf9bd75ed5218aaec3429d3bb205548684f4287d4d50f340d6ed9762495dcc9fe5c2960ecc3e4c959200543cd35ffbf92b4bb3"
+  "sig": "95ebb7625eebf7b336e20810c920ea7e0e432daa71f1a9f04d6b7a1ab779d779e2b8c9d860cbf84688fece01f76fa7b1eeccde6b0734c1ddeff5c06732b56f67"
 }
