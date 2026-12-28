@@ -3,6 +3,59 @@
   "items": [
     {
       "title": {
+        "de": "News",
+        "en": "News",
+        "fr": "Actualité"
+      },
+      "text": {
+        "de": "d",
+        "en": "d",
+        "fr": "d"
+      },
+      "media": {
+        "file": "media_1798461831189.png",
+        "w": 576,
+        "h": 288,
+        "frames": 1,
+        "cols": 1,
+        "fps": 8,
+        "sha256": "9bbab374ddadc6211fe357d48c8070275c13c85fe611d0087384a3dd3cd772bc",
+        "full": true,
+        "screen": true,
+        "auto": true
+      },
+      "id": "news-1798461854992"
+    },
+    {
+      "title": {
+        "de": "Bekanntes Problem",
+        "en": "Bekanntes Problem:",
+        "fr": "Problème connu"
+      },
+      "text": {
+        "de": "Wir kennen den Fehler bei der Minimap und arbeiten daran.",
+        "en": "We are aware of the bug with the minimap and are working on it.",
+        "fr": "Nous sommes au courant du problème concernant la mini-carte et nous y travaillons."
+      },
+      "codeInfo": {
+        "de": "Bei Kauf der neuen Mod wird 10 erstattet",
+        "en": "When you purchase the new mod, 10 will be refunded",
+        "fr": "Lors de l’achat du nouveau mod, 10 seront remboursés"
+      },
+      "tag": "event",
+      "code": "hhh",
+      "pin": true,
+      "notify": true,
+      "banner": true,
+      "place": {
+        "x": 1,
+        "z": 1,
+        "dim": 1
+      },
+      "id": "news-1798461786947"
+    },
+    {
+      "title": {
         "de": "❤❤✔⚠☃",
         "en": "❤❤✔⚠☃",
         "fr": "❤❤✔⚠☃"
@@ -13,22 +66,18 @@
         "fr": "★☆☆❤"
       },
       "media": {
-        "file": "media_1798424105997.png",
+        "file": "media_1798462504214.png",
         "w": 576,
         "h": 288,
         "frames": 1,
         "cols": 1,
         "fps": 8,
+        "sha256": "9bbab374ddadc6211fe357d48c8070275c13c85fe611d0087384a3dd3cd772bc",
         "full": true,
         "screen": true,
         "auto": true
       },
-      "progress": {
-        "label": "Ziel",
-        "value": 1,
-        "max": 12
-      },
-      "id": "news-1798424182728"
+      "id": "news-1798424182728-my7a568s"
     },
     {
       "title": {
@@ -107,9 +156,11 @@
     "file": "patch.txt",
     "versions": [
       "1.11.6"
-    ]
+    ],
+    "sha256": "5e6e8b991ba7c26d8af0be1333441f6d7d042ca6544f9425b7691357a6d15ffa"
   },
-  "themes": [
+  "inventoryButton": true,
+  "themesOff": [
     {
       "name": "silvester",
       "from": "2026-12-25",
@@ -122,5 +173,33 @@
       "anim": true
     }
   ],
-  "inventoryButton": true
+  "themes": [
+    {
+      "name": "weihnachten",
+      "from": "2026-12-01",
+      "to": "2027-12-26",
+      "greeting": {
+        "de": "Frohe Weihnachten!",
+        "en": "Merry Christmas!",
+        "fr": "Joyeux Noël !"
+      },
+      "anim": true
+    }
+  ],
+  "off": [
+    {
+      "name": "calc"
+    }
+  ],
+  "recheck": {
+    "round": 1798461998378,
+    "text": {
+      "de": "Es gibt Hinweise auf unbefügte Nutzer."
+    }
+  },
+  "locks": {
+    "data": "eyJyZXYiOjE3OTg0NjIyNTExMjQsImxpc3QiOlt7ImlkIjoiOWIyNWU1YmUxMTRlZGZmYjc1MzYzZmIwNjNjZDdlNzUiLCJhdCI6IjIwMjctMDEtMTgiLCJub3RlIjoiIn1dfQ==",
+    "sig": "e54e7d0fd30ce7e1a4ba10391420d04fd6677e10f075e62bd73377922b85873a139a15e4037edc462e7e6716d9389fb80387a25937c4bd8006d7a95804a656e7"
+  },
+  "sig": "eb371bc85524d46f1bb0ec08da5c37e4b7d3f85a1358dfb6e115f2c42adae82d810728f9964b3ebddb03a40b1080c16abd600bfa42d4f22229abbac0e24aa50a"
 }
