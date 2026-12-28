@@ -1,18 +1,31 @@
 {
-  "latest": "1.11.6.43",
+  "latest": "1.11.6.55",
   "items": [
     {
-      "id": "rtp-2026-12-28-0038",
       "title": {
-        "de": "Biom-Koordinaten erweitert",
-        "en": "Biome coordinates extended",
-        "fr": "Coordonnées des biomes étendues"
+        "de": "Event angekündigt",
+        "en": "Event announced",
+        "fr": "Événement annoncé"
       },
       "text": {
-        "de": "Neuester Stand: 28.12.2026, 00:38 Uhr\n26888 zusätzliche Fundorte in Overworld, Nether und End.\nStarte Minecraft einmal neu, damit sie aktiv sind.",
-        "en": "Up to date as of 28.12.2026, 00:38\n26888 additional locations in the Overworld, Nether and End.\nRestart Minecraft once to activate them.",
-        "fr": "À jour au 28.12.2026, 00:38\n26888 emplacements supplémentaires dans l’Overworld, le Nether et l’End.\nRedémarre Minecraft une fois pour les activer."
-      }
+        "de": "Wann: Test\nWo: \nMach mit!",
+        "en": "When: Test\nWhere:\nTake part!",
+        "fr": "Quand : Test\nOù :\nParticipez !"
+      },
+      "link": "https://",
+      "tag": "event",
+      "button": "join",
+      "code": "Test1",
+      "pin": true,
+      "notify": true,
+      "banner": true,
+      "place": {
+        "x": 1,
+        "z": 1,
+        "dim": 0
+      },
+      "event": "2026-12-28T01:06:00.000Z",
+      "id": "news-1798419932155"
     },
     {
       "id": "2026-12-27-willkommen",
@@ -26,6 +39,19 @@
         "en": "News now appear right in the mod.",
         "fr": "Les actualités s’affichent désormais dans le mod."
       }
+    },
+    {
+      "id": "rtp-2026-12-28-0038",
+      "title": {
+        "de": "Biom-Koordinaten erweitert",
+        "en": "Biome coordinates extended",
+        "fr": "Coordonnées des biomes étendues"
+      },
+      "text": {
+        "de": "Neuester Stand: 28.12.2026, 00:38 Uhr\n26888 zusätzliche Fundorte in Overworld, Nether und End.\nStarte Minecraft einmal neu, damit sie aktiv sind.",
+        "en": "Up to date as of 28.12.2026, 00:38\n26888 additional locations in the Overworld, Nether and End.\nRestart Minecraft once to activate them.",
+        "fr": "À jour au 28.12.2026, 00:38\n26888 emplacements supplémentaires dans l’Overworld, le Nether et l’End.\nRedémarre Minecraft une fois pour les activer."
+      }
     }
   ],
   "patch": {
@@ -33,5 +59,20 @@
     "versions": [
       "1.11.6"
     ]
-  }
+  },
+  "themes": [
+    {
+      "name": "silvester",
+      "from": "2026-12-25",
+      "to": "2027-01-02",
+      "greeting": {
+        "de": "Guten Rutsch!",
+        "en": "Happy New Year!",
+        "fr": "Bonne année !"
+      },
+      "anim": true
+    }
+  ],
+  "inventoryButton": true,
+  "pauseButton": true
 }
