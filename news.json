@@ -25,19 +25,6 @@
   "inventoryButton": true,
   "themesOff": [
     {
-      "name": "silvester",
-      "from": "2026-12-25",
-      "to": "2027-01-02",
-      "greeting": {
-        "de": "Guten Rutsch!",
-        "en": "Happy New Year!",
-        "fr": "Bonne année !"
-      },
-      "anim": true
-    }
-  ],
-  "themes": [
-    {
       "name": "weihnachten",
       "from": "2026-12-01",
       "to": "2027-12-26",
@@ -64,5 +51,18 @@
     "data": "eyJyZXYiOjE3OTg0NzA1MDY3MTUsImxpc3QiOltdfQ==",
     "sig": "488d48a466e00b110323e45f9201628d5b9813e80fbc8ef5349371688186153c9d94a79374d8414147acad5aa31db163b8197818bfd3e991562cff201b2a0ea5"
   },
-  "sig": "1b62d07abb1957b51756a1be16286629c4028327df831f550533309abb1230dafcfcc4a8405e525cb135925e34af5464b303679e47e16606c571379e23a04d50"
+  "themes": [
+    {
+      "name": "silvester",
+      "from": "2026-12-25",
+      "to": "2027-01-02",
+      "greeting": {
+        "de": "Guten Rutsch!",
+        "en": "Happy New Year!",
+        "fr": "Bonne année !"
+      },
+      "anim": true
+    }
+  ],
+  "sig": "5f33de67ed4b563b0c4afb72e1cc9b09654726af86280833fa1153cbbd758b80127791c8b9d8b5884380d83f99aa3d8cc691cd02d891e22fb322c1b1364ef519"
 }
