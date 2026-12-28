@@ -1,6 +1,55 @@
 {
-  "latest": "1.11.6.55",
+  "latest": "1.11.6.80",
   "items": [
+    {
+      "title": {
+        "de": "❤❤✔⚠☃",
+        "en": "❤❤✔⚠☃",
+        "fr": "❤❤✔⚠☃"
+      },
+      "text": {
+        "de": "★☆☆❤",
+        "en": "★☆☆❤",
+        "fr": "★☆☆❤"
+      },
+      "media": {
+        "file": "media_1798424105997.png",
+        "w": 576,
+        "h": 288,
+        "frames": 1,
+        "cols": 1,
+        "fps": 8,
+        "full": true,
+        "screen": true,
+        "auto": true
+      },
+      "progress": {
+        "label": "Ziel",
+        "value": 1,
+        "max": 12
+      },
+      "id": "news-1798424182728"
+    },
+    {
+      "title": {
+        "de": "Danke!",
+        "en": "Thank you!",
+        "fr": "Merci !"
+      },
+      "text": {
+        "de": "Danke für eure Unterstützung!",
+        "en": "Thank you for your support!",
+        "fr": "Nous vous remercions pour votre soutien!"
+      },
+      "link": "https://",
+      "tag": "event",
+      "button": "join",
+      "code": "ggg",
+      "pin": true,
+      "notify": true,
+      "banner": true,
+      "id": "news-1798423703757"
+    },
     {
       "title": {
         "de": "Event angekündigt",
@@ -73,6 +122,5 @@
       "anim": true
     }
   ],
-  "inventoryButton": true,
-  "pauseButton": true
+  "inventoryButton": true
 }
