@@ -3,17 +3,17 @@
   "items": [
     {
       "title": {
-        "de": "News",
-        "en": "News",
-        "fr": "Actualité"
+        "de": "11",
+        "en": "11",
+        "fr": "11"
       },
       "text": {
-        "de": "d",
-        "en": "d",
-        "fr": "d"
+        "de": "11",
+        "en": "11",
+        "fr": "11"
       },
       "media": {
-        "file": "media_1798461831189.png",
+        "file": "media_1798464139120.png",
         "w": 576,
         "h": 288,
         "frames": 1,
@@ -24,119 +24,7 @@
         "screen": true,
         "auto": true
       },
-      "id": "news-1798461854992"
-    },
-    {
-      "title": {
-        "de": "Bekanntes Problem",
-        "en": "Bekanntes Problem:",
-        "fr": "Problème connu"
-      },
-      "text": {
-        "de": "Wir kennen den Fehler bei der Minimap und arbeiten daran.",
-        "en": "We are aware of the bug with the minimap and are working on it.",
-        "fr": "Nous sommes au courant du problème concernant la mini-carte et nous y travaillons."
-      },
-      "codeInfo": {
-        "de": "Bei Kauf der neuen Mod wird 10 erstattet",
-        "en": "When you purchase the new mod, 10 will be refunded",
-        "fr": "Lors de l’achat du nouveau mod, 10 seront remboursés"
-      },
-      "tag": "event",
-      "code": "hhh",
-      "pin": true,
-      "notify": true,
-      "banner": true,
-      "place": {
-        "x": 1,
-        "z": 1,
-        "dim": 1
-      },
-      "id": "news-1798461786947"
-    },
-    {
-      "title": {
-        "de": "❤❤✔⚠☃",
-        "en": "❤❤✔⚠☃",
-        "fr": "❤❤✔⚠☃"
-      },
-      "text": {
-        "de": "★☆☆❤",
-        "en": "★☆☆❤",
-        "fr": "★☆☆❤"
-      },
-      "media": {
-        "file": "media_1798462504214.png",
-        "w": 576,
-        "h": 288,
-        "frames": 1,
-        "cols": 1,
-        "fps": 8,
-        "sha256": "9bbab374ddadc6211fe357d48c8070275c13c85fe611d0087384a3dd3cd772bc",
-        "full": true,
-        "screen": true,
-        "auto": true
-      },
-      "id": "news-1798424182728-my7a568s"
-    },
-    {
-      "title": {
-        "de": "Danke!",
-        "en": "Thank you!",
-        "fr": "Merci !"
-      },
-      "text": {
-        "de": "Danke für eure Unterstützung!",
-        "en": "Thank you for your support!",
-        "fr": "Nous vous remercions pour votre soutien!"
-      },
-      "link": "https://",
-      "tag": "event",
-      "button": "join",
-      "code": "ggg",
-      "pin": true,
-      "notify": true,
-      "banner": true,
-      "id": "news-1798423703757"
-    },
-    {
-      "title": {
-        "de": "Event angekündigt",
-        "en": "Event announced",
-        "fr": "Événement annoncé"
-      },
-      "text": {
-        "de": "Wann: Test\nWo: \nMach mit!",
-        "en": "When: Test\nWhere:\nTake part!",
-        "fr": "Quand : Test\nOù :\nParticipez !"
-      },
-      "link": "https://",
-      "tag": "event",
-      "button": "join",
-      "code": "Test1",
-      "pin": true,
-      "notify": true,
-      "banner": true,
-      "place": {
-        "x": 1,
-        "z": 1,
-        "dim": 0
-      },
-      "event": "2026-12-28T01:06:00.000Z",
-      "id": "news-1798419932155"
-    },
-    {
-      "id": "2026-12-27-willkommen",
-      "title": {
-        "de": "Willkommen",
-        "en": "Welcome",
-        "fr": "Bienvenue"
-      },
-      "text": {
-        "de": "Ab jetzt gibt es Neuigkeiten direkt in der Mod.",
-        "en": "News now appear right in the mod.",
-        "fr": "Les actualités s’affichent désormais dans le mod."
-      }
+      "id": "news-1798464148770"
     },
     {
       "id": "rtp-2026-12-28-0038",
@@ -201,5 +89,5 @@
     "data": "eyJyZXYiOjE3OTg0NjIyNTExMjQsImxpc3QiOlt7ImlkIjoiOWIyNWU1YmUxMTRlZGZmYjc1MzYzZmIwNjNjZDdlNzUiLCJhdCI6IjIwMjctMDEtMTgiLCJub3RlIjoiIn1dfQ==",
     "sig": "e54e7d0fd30ce7e1a4ba10391420d04fd6677e10f075e62bd73377922b85873a139a15e4037edc462e7e6716d9389fb80387a25937c4bd8006d7a95804a656e7"
   },
-  "sig": "eb371bc85524d46f1bb0ec08da5c37e4b7d3f85a1358dfb6e115f2c42adae82d810728f9964b3ebddb03a40b1080c16abd600bfa42d4f22229abbac0e24aa50a"
+  "sig": "612b3591950389a9a03e7dcd73cf9bd75ed5218aaec3429d3bb205548684f4287d4d50f340d6ed9762495dcc9fe5c2960ecc3e4c959200543cd35ffbf92b4bb3"
 }
