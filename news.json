@@ -2,6 +2,19 @@
   "latest": "1.11.6.80",
   "items": [
     {
+      "title": {
+        "de": "ssd",
+        "en": "ssd",
+        "fr": "SSD"
+      },
+      "text": {
+        "de": "ssdsd",
+        "en": "Add a campaign name",
+        "fr": "ssdsd"
+      },
+      "id": "news-1798650943351"
+    },
+    {
       "id": "rtp-2026-12-28-0038",
       "title": {
         "de": "Biom-Koordinaten erweitert",
@@ -25,40 +38,6 @@
   "inventoryButton": true,
   "themesOff": [
     {
-      "name": "silvester",
-      "from": "2026-12-25",
-      "to": "2027-01-02",
-      "greeting": {
-        "de": "Guten Rutsch!",
-        "en": "Happy New Year!",
-        "fr": "Bonne année !"
-      },
-      "anim": true
-    }
-  ],
-  "off": [
-    {
-      "name": "calc"
-    },
-    {
-      "name": "sherds"
-    },
-    {
-      "name": "loot"
-    }
-  ],
-  "recheck": {
-    "round": 1798648089819,
-    "text": {
-      "de": "Es gibt Hinweise auf unbefügte Nutzer."
-    }
-  },
-  "locks": {
-    "data": "eyJyZXYiOjE3OTg0NzA1MDY3MTUsImxpc3QiOltdfQ==",
-    "sig": "488d48a466e00b110323e45f9201628d5b9813e80fbc8ef5349371688186153c9d94a79374d8414147acad5aa31db163b8197818bfd3e991562cff201b2a0ea5"
-  },
-  "themes": [
-    {
       "name": "weihnachten",
       "from": "2026-12-01",
       "to": "2027-12-26",
@@ -70,76 +49,33 @@
       "anim": true
     }
   ],
-  "promo": {
-    "on": true,
-    "keep": true,
-    "pin": false,
-    "name": {
-      "de": "Release Pathlight",
-      "en": "Pathlight Release",
-      "fr": "Libérer le Pathlight"
-    },
-    "title": {
-      "de": "Hole dir 10Mio als Belohnung für",
-      "en": "Get 10mio as a reward for",
-      "fr": "Obtenez 10 mio en récompense"
-    },
-    "text": {
-      "de": "sdswdsd",
-      "en": "sdswdsd",
-      "fr": "SDSWDSD"
-    },
-    "color": "#4ae887",
-    "frame": "gold",
-    "center": true,
-    "icon": "acacia_trapdoor",
-    "file": "widget_1798647856284.png",
-    "sha256": "e964ea4531bbb19b7f43f797ec5f839a8b295d2bacf9e2c7c575f2e5cc43fba7",
-    "w": 64,
-    "h": 64,
-    "buttons": [
-      {
-        "action": "discord",
-        "label": {
-          "de": "Hole dir es",
-          "en": "get it",
-          "fr": "comprendre"
-        }
-      }
-    ],
-    "id": "promo-myacickw"
-  },
-  "appeal": {
-    "title": {
-      "de": "sfdfsf",
-      "en": "sfdfsf",
-      "fr": "SFDFSF"
-    },
-    "text": {
-      "de": "♥ Dir gefällt Pathlight? Unterstütze mich gerne mit einer HugoSMP-Ingame-Spende an Liionn.",
-      "en": "♥ Enjoying Pathlight? Feel free to support me with a HugoSMP in-game donation to Liionn.",
-      "fr": "♥ Vous aimez Pathlight ? Vous pouvez me soutenir par un don en jeu HugoSMP à Liionn."
-    },
-    "color": "#74e84a",
-    "progress": {
-      "label": {},
-      "value": 1,
-      "max": 9
-    },
-    "all": true,
-    "id": "appeal-myacjfe2"
-  },
-  "waypoints": [
+  "off": [
     {
-      "id": "wp-myaclpa30",
-      "name": {
-        "de": "wewd"
-      },
-      "x": 1,
-      "z": 1,
-      "y": 1,
-      "dim": 0
+      "name": "calc"
     }
   ],
-  "sig": "9fc80d8c415d2dcafc1429a54f15538d67aacf1a19a4a9d3cdc2a78e32d8bbf4a1cedb412535a5105bc93caf919d97d26d0c8f02fb2e6fe9e406becf282000a9"
+  "recheck": {
+    "round": 1798461998378,
+    "text": {
+      "de": "Es gibt Hinweise auf unbefügte Nutzer."
+    }
+  },
+  "locks": {
+    "data": "eyJyZXYiOjE3OTg0NzA1MDY3MTUsImxpc3QiOltdfQ==",
+    "sig": "488d48a466e00b110323e45f9201628d5b9813e80fbc8ef5349371688186153c9d94a79374d8414147acad5aa31db163b8197818bfd3e991562cff201b2a0ea5"
+  },
+  "themes": [
+    {
+      "name": "silvester",
+      "from": "2026-12-25",
+      "to": "2027-01-02",
+      "greeting": {
+        "de": "Guten Rutsch!",
+        "en": "Happy New Year!",
+        "fr": "Bonne année !"
+      },
+      "anim": true
+    }
+  ],
+  "sig": "60c5bd07ae8496b344f271de72276214929973fa264e9a792d8231d74a02d16887639a4ce83579a1631463e0f59c189da121f5617b3ed2caccc4cd8d6a87a20a"
 }
