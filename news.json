@@ -25,34 +25,6 @@
   "inventoryButton": true,
   "themesOff": [
     {
-      "name": "weihnachten",
-      "from": "2026-12-01",
-      "to": "2027-12-26",
-      "greeting": {
-        "de": "Frohe Weihnachten!",
-        "en": "Merry Christmas!",
-        "fr": "Joyeux Noël !"
-      },
-      "anim": true
-    }
-  ],
-  "off": [
-    {
-      "name": "calc"
-    }
-  ],
-  "recheck": {
-    "round": 1798461998378,
-    "text": {
-      "de": "Es gibt Hinweise auf unbefügte Nutzer."
-    }
-  },
-  "locks": {
-    "data": "eyJyZXYiOjE3OTg0NzA1MDY3MTUsImxpc3QiOltdfQ==",
-    "sig": "488d48a466e00b110323e45f9201628d5b9813e80fbc8ef5349371688186153c9d94a79374d8414147acad5aa31db163b8197818bfd3e991562cff201b2a0ea5"
-  },
-  "themes": [
-    {
       "name": "silvester",
       "from": "2026-12-25",
       "to": "2027-01-02",
@@ -64,5 +36,110 @@
       "anim": true
     }
   ],
-  "sig": "5f33de67ed4b563b0c4afb72e1cc9b09654726af86280833fa1153cbbd758b80127791c8b9d8b5884380d83f99aa3d8cc691cd02d891e22fb322c1b1364ef519"
+  "off": [
+    {
+      "name": "calc"
+    },
+    {
+      "name": "sherds"
+    },
+    {
+      "name": "loot"
+    }
+  ],
+  "recheck": {
+    "round": 1798648089819,
+    "text": {
+      "de": "Es gibt Hinweise auf unbefügte Nutzer."
+    }
+  },
+  "locks": {
+    "data": "eyJyZXYiOjE3OTg0NzA1MDY3MTUsImxpc3QiOltdfQ==",
+    "sig": "488d48a466e00b110323e45f9201628d5b9813e80fbc8ef5349371688186153c9d94a79374d8414147acad5aa31db163b8197818bfd3e991562cff201b2a0ea5"
+  },
+  "themes": [
+    {
+      "name": "weihnachten",
+      "from": "2026-12-01",
+      "to": "2027-12-26",
+      "greeting": {
+        "de": "Frohe Weihnachten!",
+        "en": "Merry Christmas!",
+        "fr": "Joyeux Noël !"
+      },
+      "anim": true
+    }
+  ],
+  "promo": {
+    "on": true,
+    "keep": true,
+    "pin": false,
+    "name": {
+      "de": "Release Pathlight",
+      "en": "Pathlight Release",
+      "fr": "Libérer le Pathlight"
+    },
+    "title": {
+      "de": "Hole dir 10Mio als Belohnung für",
+      "en": "Get 10mio as a reward for",
+      "fr": "Obtenez 10 mio en récompense"
+    },
+    "text": {
+      "de": "sdswdsd",
+      "en": "sdswdsd",
+      "fr": "SDSWDSD"
+    },
+    "color": "#4ae887",
+    "frame": "gold",
+    "center": true,
+    "icon": "acacia_trapdoor",
+    "file": "widget_1798647856284.png",
+    "sha256": "e964ea4531bbb19b7f43f797ec5f839a8b295d2bacf9e2c7c575f2e5cc43fba7",
+    "w": 64,
+    "h": 64,
+    "buttons": [
+      {
+        "action": "discord",
+        "label": {
+          "de": "Hole dir es",
+          "en": "get it",
+          "fr": "comprendre"
+        }
+      }
+    ],
+    "id": "promo-myacickw"
+  },
+  "appeal": {
+    "title": {
+      "de": "sfdfsf",
+      "en": "sfdfsf",
+      "fr": "SFDFSF"
+    },
+    "text": {
+      "de": "♥ Dir gefällt Pathlight? Unterstütze mich gerne mit einer HugoSMP-Ingame-Spende an Liionn.",
+      "en": "♥ Enjoying Pathlight? Feel free to support me with a HugoSMP in-game donation to Liionn.",
+      "fr": "♥ Vous aimez Pathlight ? Vous pouvez me soutenir par un don en jeu HugoSMP à Liionn."
+    },
+    "color": "#74e84a",
+    "progress": {
+      "label": {},
+      "value": 1,
+      "max": 9
+    },
+    "all": true,
+    "id": "appeal-myacjfe2"
+  },
+  "waypoints": [
+    {
+      "id": "wp-myaclpa30",
+      "name": {
+        "de": "wewd"
+      },
+      "x": 1,
+      "z": 1,
+      "y": 1,
+      "dim": 0
+    }
+  ],
+  "sig": "66af9d1144b2b19a427fced212d72b03ea81095ff85afde461782a5d89e10bc1b5bc74c8723d5fc3a905f7390559904d59ade93647a9647e2e1fc2c17891bd38"
 }
