@@ -2,16 +2,16 @@
   "latest": "1.11.6.80",
   "items": [
     {
-      "id": "rtp-2027-01-01-1744",
+      "id": "rtp-2027-01-01-1805",
       "title": {
         "de": "Biom-Koordinaten erweitert",
         "en": "Biome coordinates extended",
         "fr": "Coordonnées des biomes étendues"
       },
       "text": {
-        "de": "Neuester Stand: 01.01.2027, 17:44 Uhr\n59326 zusätzliche Fundorte in Overworld, Nether und End.\nStarte Minecraft einmal neu, damit sie aktiv sind.",
-        "en": "Up to date as of 01.01.2027, 17:44\n59326 additional locations in the Overworld, Nether and End.\nRestart Minecraft once to activate them.",
-        "fr": "À jour au 01.01.2027, 17:44\n59326 emplacements supplémentaires dans l’Overworld, le Nether et l’End.\nRedémarre Minecraft une fois pour les activer."
+        "de": "Neuester Stand: 01.01.2027, 18:05 Uhr\n59326 zusätzliche Fundorte in Overworld, Nether und End.\nStarte Minecraft einmal neu, damit sie aktiv sind.",
+        "en": "Up to date as of 01.01.2027, 18:05\n59326 additional locations in the Overworld, Nether and End.\nRestart Minecraft once to activate them.",
+        "fr": "À jour au 01.01.2027, 18:05\n59326 emplacements supplémentaires dans l’Overworld, le Nether et l’End.\nRedémarre Minecraft une fois pour les activer."
       }
     },
     {
@@ -79,5 +79,5 @@
       "anim": true
     }
   ],
-  "sig": "53fff8b5f411130ec97d4a3df4ee48f0b25cb5cc7f18edb969ad54cef9ca7311446c12b27a2655cde27874cfb3f1602a0c055538b9e590f249653b1402a8f4c7"
+  "sig": "b968303307ca949443780386820e076a1ffde62d2d234eea55947f78615d6b7222c2436a84999b3cfe76777ae34c78d08d5d636a7f2bd6dbadbcc02ff4c67e1c"
 }
