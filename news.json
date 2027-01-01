@@ -2,6 +2,19 @@
   "latest": "1.11.6.80",
   "items": [
     {
+      "id": "rtp-2027-01-01-1744",
+      "title": {
+        "de": "Biom-Koordinaten erweitert",
+        "en": "Biome coordinates extended",
+        "fr": "Coordonnées des biomes étendues"
+      },
+      "text": {
+        "de": "Neuester Stand: 01.01.2027, 17:44 Uhr\n59326 zusätzliche Fundorte in Overworld, Nether und End.\nStarte Minecraft einmal neu, damit sie aktiv sind.",
+        "en": "Up to date as of 01.01.2027, 17:44\n59326 additional locations in the Overworld, Nether and End.\nRestart Minecraft once to activate them.",
+        "fr": "À jour au 01.01.2027, 17:44\n59326 emplacements supplémentaires dans l’Overworld, le Nether et l’End.\nRedémarre Minecraft une fois pour les activer."
+      }
+    },
+    {
       "title": {
         "de": "ssd",
         "en": "ssd",
@@ -13,19 +26,6 @@
         "fr": "ssdsd"
       },
       "id": "news-1798650943351"
-    },
-    {
-      "id": "rtp-2026-12-28-0038",
-      "title": {
-        "de": "Biom-Koordinaten erweitert",
-        "en": "Biome coordinates extended",
-        "fr": "Coordonnées des biomes étendues"
-      },
-      "text": {
-        "de": "Neuester Stand: 28.12.2026, 00:38 Uhr\n26888 zusätzliche Fundorte in Overworld, Nether und End.\nStarte Minecraft einmal neu, damit sie aktiv sind.",
-        "en": "Up to date as of 28.12.2026, 00:38\n26888 additional locations in the Overworld, Nether and End.\nRestart Minecraft once to activate them.",
-        "fr": "À jour au 28.12.2026, 00:38\n26888 emplacements supplémentaires dans l’Overworld, le Nether et l’End.\nRedémarre Minecraft une fois pour les activer."
-      }
     }
   ],
   "patch": {
@@ -33,7 +33,9 @@
     "versions": [
       "1.11.6"
     ],
-    "sha256": "5e6e8b991ba7c26d8af0be1333441f6d7d042ca6544f9425b7691357a6d15ffa"
+    "gz": "patch.txt.gz",
+    "gzSize": 2008818,
+    "sha256": "d2bf81071ec401935a142260f3a14d801065145bd994f05cd4b69c34d9cad395"
   },
   "inventoryButton": true,
   "themesOff": [
@@ -77,5 +79,5 @@
       "anim": true
     }
   ],
-  "sig": "cd508791383e400fe97d09233d8149d32355c1e856326320023b70ae61b778a21fc6f6156b8597bd50b7aeb811e378b0e4f81f23ba6d7fab591b8dc828b0e947"
+  "sig": "53fff8b5f411130ec97d4a3df4ee48f0b25cb5cc7f18edb969ad54cef9ca7311446c12b27a2655cde27874cfb3f1602a0c055538b9e590f249653b1402a8f4c7"
 }
